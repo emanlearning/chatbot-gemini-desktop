@@ -3,8 +3,7 @@ import openai
 
 class ChatBot():
     def __init__(self):
-        openai.api_key = ("sk-svcacct-b_bcCH7MRTViMtKwBuTpLJBa4gN0bUJCcVkFBG46AFbtgX93x5sMZZHpW5nFVKZ2vIGkHeVnlGT"
-                          "3BlbkFJSfXjr76v9pZXmWRc0MMBFOoskaHDZAeGZp8K7_wY3uwr9TwiYcYTQ3dZfpMbKffbGuQWdAbewA")
+        openai.api_key = ("xxxxxxxxxxxxxxxxxxxxxxxxx")
 
     def get_response(self, user_input):
         response = openai.Completion.create(
