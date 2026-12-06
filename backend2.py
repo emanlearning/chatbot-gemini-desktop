@@ -3,7 +3,7 @@ from google import genai
 
 class ChatBot():
     def __init__(self):
-        self.client = genai.Client(api_key="AQ.Ab8RN6Jh3j0lisfgDrSLQ7WjjQKm8QhWqdYdaYVwRkW8FNG3yw")
+        self.client = genai.Client(api_key="xxxxxxxxxxxxxxxxx")
 
 
     def get_response(self, user_input):
